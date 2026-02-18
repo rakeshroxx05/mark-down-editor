@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Markdown Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📝 Markdown Editor</h1>
+  <button onclick="toggleTheme()">🌙</button>
+</header>
+
+<div class="toolbar">
+  <button onclick="addText('**bold**')">Bold</button>
+  <button onclick="addText('*italic*')">Italic</button>
+  <button onclick="addText('# Heading')">Heading</button>
+  <button onclick="addText('`code`')">Code</button>
+  <button onclick="addText('- List item')">List</button>
+  <button onclick="addText('[Link](https://)')">Link</button>
+</div>
+
+<div class="container">
+  <textarea id="markdownInput"></textarea>
+  <div id="preview"></div>
+</div>
+
+
+<div class="actions">
+  <button onclick="saveNote()">💾 Save</button>
+  <button onclick="clearNote()">🗑 Clear</button>
+  <button onclick="downloadHTML()">⬇ Download HTML</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
